@@ -1,4 +1,4 @@
-FROM httpd:2.4-alpine@sha256:d56f7c9ec6781bb0b96170115dab2dc88bebfa6e24122594622af19877fc3175
+FROM httpd:2.4-alpine@sha256:5f1037c652aeef1cba075073b478cccb3427c3926acf939f838f3eba33425b34
 
 LABEL base_image="httpd:2.4-alpine"
 LABEL authors="Florentin Munsch <flo.m68@gmail.com>"
